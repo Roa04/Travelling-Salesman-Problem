@@ -1,6 +1,6 @@
 # Travelling Salesman Problem (TSP) Using Dynamic Programming
 
-> **Course:** Algorithms / Data Structures  
+> **Course:** ALGORITHMS ANALYSIS AND DESIGN COU 
 > **Institution:** Arab American University – Palestine (AAUP)  
 > **Team:** Roa'a Sawaftah (202210446) · Roaa Abualrob (202210514) · Saja Draghmeh (202210557)
 
